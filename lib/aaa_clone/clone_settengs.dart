@@ -30,14 +30,14 @@ class CloneSettings {
 
   // ===================
   // static const String baseUrl = 'https://shop.germaniatek.net/api/';
-  static const String baseUrl = 'https://eng-dahi.germaniatek.net/api/';
-  // static const String baseUrl = 'https://crm.kktc-buy.com/api/';
-  static const String packageNameDynamicLinks = 'com.germaniatek.kktc';
+  static const String baseUrl = 'https://true-test-round2.germaniatek.net/api/';
+  // static const String baseUrl = 'https://eng-dahi.germaniatek.net/api/';
+   static const String packageNameDynamicLinks = 'com.germaniatek.kktc';
 
   // ===================
-  static const String appNameEn = 'True Test';
-  static const String appNameAr = 'True Test';
-  static const String appNameGr = 'True Test';
+  static const String appNameEn = 'True Test 2';
+  static const String appNameAr = 'True Test 2';
+  static const String appNameGr = 'True Test 2';
   static const String currencyPriceAr = "ل.ت";
   static const String currencyPriceGr = "GRD";
 

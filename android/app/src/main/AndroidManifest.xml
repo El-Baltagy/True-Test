@@ -20,7 +20,7 @@
    <application
        android:usesCleartextTraffic="true"
        android:enableOnBackInvokedCallback="true"
-       android:label="True Test"
+       android:label="True Test 2"
        android:exported="true"
        android:hardwareAccelerated="true"
        android:icon="@mipmap/ic_launcher">
