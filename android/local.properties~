@@ -1,0 +1,6 @@
+sdk.dir=C:\\Users\\SUKAR\\AppData\\Local\\Android\\sdk
+flutter.sdk=D:\\programmes\\flutter_pazar_new_3.32.0\\flutter
+flutter.versionName=1.2.8
+flutter.versionCode=28
+ndk.dir=/Users/your-user/Library/Android/sdk/ndk/25.1.8937393
+flutter.buildMode=release
